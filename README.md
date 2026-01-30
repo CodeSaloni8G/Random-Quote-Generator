@@ -4,9 +4,6 @@
 This project is a simple web application that fetches and displays random quotes using a public API.
 It is created to practice consuming external APIs using the JavaScript Fetch API.
 
-##Live Demo
-- Link: 
-
 ## Features
 - Fetch a random quote from a public API
 - Display quote text and author dynamically
